@@ -5,4 +5,4 @@
 3.Write a python program to create any one of the following management systems.
 ![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Lab%20assignment%202/Documentation/screenshots/flightmanagement.PNG)
 4. Using Numpy create random vector of size 15 and replace the maximum value by 100.
-https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Lab%20assignment%202/Documentation/screenshots/replacemaximum.PNG
+![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Lab%20assignment%202/Documentation/screenshots/replacemaximum.PNG)
