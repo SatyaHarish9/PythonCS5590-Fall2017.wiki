@@ -8,6 +8,7 @@ Objective
 Here, the objective is to implement the text classification with CNN model. Using this model, the article can be classified automatically as finance, law, lifestyle and fashion.
 
 
+Results:
 
 ![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Deep%20Learning%20Lab%20Assignment%202/Documentation/scere.png)
 
