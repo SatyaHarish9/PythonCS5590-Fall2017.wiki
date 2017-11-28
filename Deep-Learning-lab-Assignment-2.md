@@ -22,3 +22,10 @@ I did various research on text classification libraries and finally I decided to
 
 Results:
 
+![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Deep%20Learning%20Lab%20Assignment%202/Documentation/train.png)
+
+![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Deep%20Learning%20Lab%20Assignment%202/Documentation/categories.png)
+
+![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Deep%20Learning%20Lab%20Assignment%202/Documentation/output.png)
+
+![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Deep%20Learning%20Lab%20Assignment%202/Documentation/output2.PNG)
