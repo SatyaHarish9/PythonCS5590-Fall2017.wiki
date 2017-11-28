@@ -26,6 +26,8 @@ Results:
 
 ![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Deep%20Learning%20Lab%20Assignment%202/Documentation/categories.png)
 
+trained_results_1510856614file that is generated when we use the command python3 predict.py ./trained_results_dir/ new_data.csv. 
+
 ![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Deep%20Learning%20Lab%20Assignment%202/Documentation/output.png)
 
 ![](https://github.com/SatyaHarish9/PythonCS5590-Fall2017/blob/master/Deep%20Learning%20Lab%20Assignment%202/Documentation/output2.PNG)
